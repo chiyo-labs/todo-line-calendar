@@ -13,10 +13,7 @@ load_dotenv()
 app = Flask(__name__)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 CREDENTIALS_PATH = os.path.join(BASE_DIR, "credentials.json")
-SPREADSHEET_ID = os.getenv(
-    "SPREADSHEET_ID",
-    "1wzXcqVflDhUNALcN-uYb07aaxZgMf7B5BNIPZzBnxbU",
-)
+SPREADSHEET_ID = os.getenv("SPREADSHEET_ID")
 TASK_SHEET_NAME = "Tasks"
 TASK_COLUMNS = [
     "id",
